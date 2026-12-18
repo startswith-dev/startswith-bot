@@ -1,0 +1,5 @@
+.env
+bot.log
+.vscode/
+__pycache__/
+*.pyc
